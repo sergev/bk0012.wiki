@@ -7,7 +7,7 @@
 
 Чтобы получить исходные тексты, выполните команду:
 ```
-git clone https://code.google.com/p/bk0012/
+git clone https://github.com/sergev/bk0012.git
 ```
 Будет создан каталог bk0012, содержащий все файлы проекта.  Можно также использовать gitсовместимые утилиты с графическим интерфейсом, например [TortoiseGit](https://code.google.com/p/tortoisegit/) или [SmartGit](http://www.syntevo.com/smartgithg/download.html).
 
